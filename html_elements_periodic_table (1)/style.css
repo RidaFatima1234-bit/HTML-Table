@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F1EDE5;
+    color: #26352E;
+    text-align: center;
+}
+
+h1 {
+    color: #355E50;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.periodic-table {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 10px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.element {
+    min-height: 85px;
+    border: 1px solid #355E50;
+    border-radius: 8px;
+    background-color: #D8E2D9;
+    cursor: pointer;
+    padding: 10px 4px;
+    transition: 0.2s;
+}
+
+.element:hover {
+    background-color: #B6CCBE;
+    transform: translateY(-4px);
+}
+
+.element .number {
+    display: block;
+    font-size: 11px;
+    text-align: left;
+    margin-left: 5px;
+}
+
+.element .tag {
+    display: block;
+    font-size: 23px;
+    font-weight: bold;
+    margin: 5px 0;
+    color: #244C3D;
+}
+
+.element .name {
+    display: block;
+    font-size: 11px;
+}
+
+.details {
+    max-width: 500px;
+    min-height: 130px;
+    margin: 25px auto;
+    padding: 18px;
+    border: 1px solid #355E50;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.details h2 {
+    color: #355E50;
+}
+
+.details p {
+    line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+    .periodic-table {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 380px) {
+    .periodic-table {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
